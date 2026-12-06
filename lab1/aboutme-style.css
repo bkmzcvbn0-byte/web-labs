@@ -1,0 +1,54 @@
+body {
+    background-color: #595547;
+    color: #ffffff;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 14px;
+}
+
+h1, h2 {
+    color: #9fc2f8;
+    font-family: "Trebuchet MS", Georgia, sans-serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+strong {
+    color: #e4d86b;
+}
+
+a {
+    color: #ff4f4f;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #d67a7a;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p::first-letter {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+dt {
+    color: #e4d86b;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+dd {
+    font-style: italic;
+    margin-left: 20px;
+}
